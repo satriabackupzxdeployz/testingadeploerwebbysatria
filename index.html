@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Cuaca Indonesia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>7 Day Weather</h1>
+        <div class="weather-form">
+            <select id="country-select">
+                <option value="Indonesia">Indonesia</option>
+                <option value="Singapore">Singapore</option>
+                <option value="Malaysia">Malaysia</option>
+                <option value="Thailand">Thailand</option>
+                <option value="Philippines">Philippines</option>
+                <option value="Vietnam">Vietnam</option>
+                <option value="Cambodia">Cambodia</option>
+                <option value="Myanmar">Myanmar</option>
+                <option value="Laos">Laos</option>
+                <option value="Brunei">Brunei</option>
+                <option value="Timor-Leste">Timor-Leste</option>
+            </select>
+            <input type="text" id="city-input" placeholder="Masukkan nama kota (contoh: Jakarta)" value="Jakarta">
+            <button id="get-weather-btn">Ambil Cuaca 7 Hari</button>
+        </div>
+        <div id="weather-display" class="weather-info">
+            <!-- Weather data will be displayed here -->
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
